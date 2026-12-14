@@ -71,6 +71,16 @@
 
   .sticky { position:fixed; left:0; right:0; bottom:0; z-index:10; padding:10px 12px calc(10px + env(safe-area-inset-bottom)); background:rgba(20,20,20,.96); border-top:1px solid var(--line); }
   .sticky a { display:flex; align-items:center; justify-content:center; gap:8px; max-width:520px; margin:0 auto; background:var(--orange); color:#fff; text-decoration:none; font-weight:800; font-size:20px; padding:14px; border-radius:12px; }
+
+  .kw p { max-width:720px; }
+  .checks { list-style:none; padding:0; margin:14px 0 0; display:grid; gap:8px; max-width:720px; }
+  .checks li { padding-left:26px; position:relative; }
+  .checks li::before { content:"✓"; position:absolute; left:0; color:var(--orange); font-weight:800; }
+  .why { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px; }
+  .why div { background:var(--ink-2); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .why b { display:block; margin-bottom:4px; font-size:17px; }
+  .why p { margin:0; color:var(--muted); font-size:15px; }
+  .cta-mid { margin-top:22px; }
 </style>
 </head>
 <body>
@@ -91,7 +101,6 @@
         <span aria-hidden="true">📞</span>
         <span>Call (575) 418-0601<small>Tap to call · answered 24/7</small></span>
       </a>
-      <a class="btn-quote" href="https://www.selftow.com/quote.html">Or get an instant price online →</a>
 
       <ul class="points">
         <li>Answered 24/7</li>
@@ -102,12 +111,46 @@
     </div>
   </div>
 
+
+
+  <section class="kw" data-h="gallup">
+    <div class="wrap">
+      <h2>Local Gallup towing, day or night</h2>
+      <p>When you need towing in Gallup, you want a tow truck that's already close by and a driver who knows the area. We have a large network of tow trucks across Gallup, McKinley County and the I-40 corridor, so the closest available truck heads your way — in town, on I-40, US-491 and Historic Route 66, or out past the edge of town.</p>
+      <p>Breakdown, accident, a car that won't start or a vehicle that has to be moved: one call to (575) 418-0601 gets a Gallup tow truck on the way, any hour of the day.</p>
+      <ul class="checks">
+        <li>Cars, pickups, SUVs and vans</li>
+        <li>Breakdowns, accidents and no-starts</li>
+        <li>Towed to a shop, your home or anywhere you choose</li>
+        <li>24/7, including nights, weekends and holidays</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="kw" data-h="nearme" hidden>
+    <div class="wrap">
+      <h2>Towing near you in Gallup — the closest truck, not the next one in line</h2>
+      <p>If you're searching for towing near you, you're probably stuck right now. Tell us where you are — an address, a cross street, or an I-40 exit or mile marker — and we send the closest available tow truck to you.</p>
+      <p>Our network of tow trucks is spread across Gallup, McKinley County and the I-40 corridor, so there's usually a truck nearby whether you're in town or out on the highway. Most calls in and around Gallup get a truck in 30–60 minutes.</p>
+      <ul class="checks">
+        <li>The closest available tow truck is sent to you</li>
+        <li>A large network of tow trucks across Gallup and I-40</li>
+        <li>Drivers who know Gallup and its roads</li>
+        <li>Your price upfront, before the truck is sent</li>
+      </ul>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
-      <h2>Watch how it works</h2>
-      <video controls playsinline preload="none" poster="/videos/customer-how-it-works-poster.jpg" style="display:block;width:100%;max-width:720px;height:auto;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--line);background:#000;" aria-label="How SelfTow works: compare live towing prices and arrival times">
-        <source src="/videos/customer-how-it-works.mp4" type="video/mp4">
-      </video>
+      <h2>Why drivers in Gallup call us</h2>
+      <div class="why">
+        <div><b>A large network of tow trucks</b><p>Trucks spread across Gallup, McKinley County and the I-40 corridor, so one is usually close by.</p></div>
+        <div><b>The closest truck to you</b><p>We send the closest available tow truck, not whoever is next in line.</p></div>
+        <div><b>We know Gallup</b><p>From downtown and the Route 66 strip to the I-40 exits, US-491 north and the roads out to Church Rock, Gamerco and Rehoboth.</p></div>
+        <div><b>Upfront price, 24/7</b><p>You hear your price before the truck is sent. Answered day and night.</p></div>
+      </div>
+      <div class="cta-mid"><a class="btn-call" href="tel:+15754180601"><span aria-hidden="true">📞</span><span>Call (575) 418-0601<small>Tap to call · answered 24/7</small></span></a></div>
     </div>
   </section>
 
@@ -115,9 +158,9 @@
     <div class="wrap">
       <h2>How it works</h2>
       <ol class="steps">
-        <li><div><b>Call (575) 418-0601.</b> Tell us where you are (town, I-40 mile marker or exit), where the vehicle needs to go, and what you drive.</div></li>
-        <li><div><b>Get your price.</b> We quote it upfront, before anything is dispatched.</div></li>
-        <li><div><b>A tow truck comes to you.</b> Usually within 30–60 minutes in and around Gallup.</div></li>
+        <li><div><b>Call (575) 418-0601.</b> Tell us where you are (an I-40 exit or mile marker, an address or a landmark), where the vehicle needs to go, and what you drive.</div></li>
+        <li><div><b>Get your price.</b> You hear your price upfront, before anything is dispatched.</div></li>
+        <li><div><b>The closest tow truck comes to you.</b> Usually within 30–60 minutes in and around Gallup.</div></li>
       </ol>
     </div>
   </section>
@@ -165,12 +208,16 @@
 <script>
   // Match the headline to the ad group: final URLs end in ?h=<key>.
   (function () {
+    var DEFAULT = 'gallup';
     var COPY = {
       gallup: ['Gallup Towing, 24/7', 'Local Gallup towing, day or night, in town and on I-40. A tow truck usually reaches you in 30–60 minutes, with your price upfront.'],
       nearme: ['Towing Near You in Gallup, 24/7', 'Tow trucks close to you in Gallup and along I-40. Usually there in 30–60 minutes, with your price upfront.']
     };
     var m = /[?&]h=([a-z]+)/.exec(location.search);
     var copy = m && COPY[m[1]];
+    var key = (m && COPY[m[1]]) ? m[1] : DEFAULT;
+    var blocks = document.querySelectorAll('.kw');
+    for (var i = 0; i < blocks.length; i++) blocks[i].hidden = blocks[i].getAttribute('data-h') !== key;
     if (!copy) return;
     document.getElementById('headline').textContent = copy[0];
     document.getElementById('subhead').textContent = copy[1];
